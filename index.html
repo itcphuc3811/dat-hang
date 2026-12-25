@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Đặt hàng Markin</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Markin">
+<meta property="og:title" content="Đặt hàng Markin">
+<meta property="og:description" content="Bấm vào đây để đặt hàng">
+<meta property="og:image" content="https://itcphuc3811.github.io/dat-hang/nut-dat-hang.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script>
+// Trang vỏ: chỉ để Zalo hiện ảnh nút, rồi chuyển sang phiếu đặt hàng. Không chứa dữ liệu khách hàng hay giá.
+var APP = 'https://script.google.com/macros/s/AKfycbyrH4gJU6Z6Qt8A8AyznAKuz2YRatOrlQ7-puiaE_foF6n6KdN5pSQYAj1vkoRihTSwRQ/exec';
+var k = (location.search.match(/[?&]k=([A-Za-z0-9_-]{12,40})(&|$)/) || [])[1];
+if (k) location.replace(APP + '?k=' + k);
+</script>
+<style>
+body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; background: #00A362; color: #fff; min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; box-sizing: border-box; }
+p { font-size: 18px; line-height: 1.5; max-width: 420px; }
+</style>
+</head>
+<body>
+<p id="chu">Đang mở phiếu đặt hàng Markin...</p>
+<script>
+if (!k) document.getElementById('chu').textContent = 'Link chưa đúng. Anh/chị bấm lại nút đặt hàng Markin gửi trong Zalo giúp em.';
+</script>
+</body>
+</html>
